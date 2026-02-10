@@ -1,97 +1,82 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    background: #000;
-    font-family: 'Poppins', sans-serif;
-    color: #f5f5f5;
-    line-height: 1.8;
+  background: #000;
+  color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-/* MAIN CONTAINER */
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 40px 20px;
+/* TITLE */
+.title {
+  text-align: center;
+  padding: 30px;
 }
 
-/* CARD BASE */
+.title h1 {
+  font-size: 3rem;
+  color: #ffd700;
+  letter-spacing: 4px;
+  text-shadow: 0 0 25px rgba(255,215,0,0.6);
+}
+
+/* GRID */
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 0 40px;
+}
+
+/* CARD */
 .card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 215, 0, 0.15);
-    border-radius: 15px;
-    padding: 25px;
-    margin: 25px 0;
-    box-shadow: 0 0 20px rgba(255, 215, 0, 0.05);
-    transition: all 0.4s ease;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,215,0,0.2);
+  border-radius: 18px;
+  padding: 26px;
+  line-height: 1.7;
+  box-shadow: 0 0 22px rgba(255,215,0,0.08);
 }
 
-/* HOVER EFFECT */
-.card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 0 30px rgba(255, 215, 0, 0.25);
-}
-
-/* ALIGNMENTS */
-.left {
-    text-align: left;
-    margin-right: auto;
-}
-
-.right {
-    text-align: right;
-    margin-left: auto;
-}
-
-/* TITLE CARD */
-.title-card h2 {
-    font-size: 2.5rem;
-    color: #ffd700;
-    letter-spacing: 2px;
-}
-
-/* HIGHLIGHTED MESSAGE */
+/* HIGHLIGHT */
 .highlight {
-    border-left: 4px solid #ffd700;
+  border-left: 5px solid #ffd700;
 }
 
-/* TEXT */
-p {
-    font-size: 1rem;
-    color: #eaeaea;
+.card h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
 }
 
-h2 {
-    margin-bottom: 15px;
-    color: #ffffff;
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
 }
 
-/* FINAL JESUS MESSAGE */
-.jesus {
-    text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(to top, #000, #111);
+.footer h2 {
+  color: #ffd700;
+  font-size: 1.8rem;
+  text-shadow: 0 0 20px rgba(255,215,0,0.6);
 }
 
-.jesus h1 {
-    font-size: 2.5rem;
-    color: #ffd700;
-    letter-spacing: 2px;
-    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
-}
+/* MOBILE */
+@media (max-width: 900px) {
+  body {
+    height: auto;
+  }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
-    .left, .right {
-        text-align: center;
-    }
-
-    .jesus h1 {
-        font-size: 2rem;
-    }
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
 }
